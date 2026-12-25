@@ -9,7 +9,7 @@ Currently deepening my focus in **Embedded Linux, C++20 systems engineering, and
 - **Backend & Distributed Systems:** Python (FastAPI, AsyncIO), Java (Spring Boot), PostgreSQL, Docker, and CI/CD automation.
 - **Engineering Focus:** Performance profiling, deterministic behavior, clean architecture (ADR/trade-offs), and reliability under real-world constraints.
 
-- **Certifications:** GitHub Copilot (`GH-300`) • HIPAA Compliance (2021)
+- **Certifications:** GitHub Copilot (`GH-300`) • HIPAA Compliance (2026)
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/yurii-kazan-504a9a214) • `Lviv, Ukraine`
 
 ---
