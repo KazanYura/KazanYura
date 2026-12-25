@@ -18,7 +18,7 @@ Currently deepening my focus in **Embedded Linux, C++20 systems engineering, and
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[DevFlow Orchestrator](#https://github.com/KazanYura/workspace-flow)** | `C++20` `Windows API` `Dear ImGui` `YAML` | Native desktop utility automating dev environments with CPU thermal monitoring |
+| **[DevFlow Orchestrator](https://github.com/KazanYura/workspace-flow)** | `C++20` `Windows API` `Dear ImGui` `YAML` | Native desktop utility automating dev environments with CPU thermal monitoring |
 
 ---
 
