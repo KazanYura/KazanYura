@@ -18,9 +18,7 @@ Currently deepening my focus in **Embedded Linux, C++20 systems engineering, and
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[Embedded Telemetry Bridge](#)** | `C++20` `Arduino` `QEMU` `UART` `CMake` | Hardware sensor bridge: binary serial protocol with CRC validation → Linux daemon |
 | **[DevFlow Orchestrator](#)** | `C++20` `Windows API` `Dear ImGui` `YAML` | Native desktop utility automating dev environments with CPU thermal monitoring |
-| **[AI Log Analyzer](https://github.com/KazanYura/ai_log_analyzer)** | `Python` `FastAPI` `Docker` `RAG` | Distributed microservices platform for automated log ingestion & troubleshooting |
 
 ---
 
